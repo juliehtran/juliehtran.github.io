@@ -1937,10 +1937,9 @@ article.special {
 }
 
 header p {
-  font-family: 'Poppins', sans-serif;
-  font-size: 0.9em;
-  margin-right: 50px;
-  margin-bottom: 0;
+	font-family: 'Poppins', sans-serif;
+	font-size: 0.9em;
+	margin-block: 0.75rem; 
 }
 
 .about-container h1 {
